@@ -1,4 +1,3 @@
-# Testing Data Loader
 You've made edits and want to test them out to see how they work. 
 ## 1. Run the core unit tests
 These tests do not require connectivity and are reasonably performant.
