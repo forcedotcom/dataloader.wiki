@@ -46,14 +46,13 @@ Use an API enabled org. This includes developer orgs with the limitations listed
 3. Set Label to "TestField"
 4. Set Plural Label to "TestFields"
 5. Save
-6. Click TestField
-7. Custom Fields -> New (Create TestField.TestField Field)
-8. Set Data Type to "TestField" -> Next
-9. Set Field Label to "TestField"
-10. Set External ID to true -> Next
-11. Set Length to "100" -> Next
-12. Next
-13. Save
+6. Custom Fields -> New (Create TestField.TestField Field)
+7. Set Data Type to "Text" -> Next
+8. Set Field Label to "TestField"
+9. Set External ID to true -> Next
+10. Set Length to "100" -> Next
+11. Next
+12. Save
 
 ### Customize the Contact entity
 1. Navigate to Contacts -> Fields
