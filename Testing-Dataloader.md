@@ -92,6 +92,7 @@ Use an API enabled org. This includes developer orgs with the limitations listed
 #### Setup passwords
 1. Activate both accounts with the same password
 2. Encrypt the password with Data Loader
+
 `java -cp [jar] com.salesforce.dataloader.security.EncryptionUtil -e [PASSWORD]`
 
 ### Modify POM.XML
