@@ -110,7 +110,7 @@ Pass the below arguments to maven or modify the pom.xml (just don't check the mo
 ## Run the integration tests
 These tests encompass the core unit tests and all integration tests
 
-`$ mvn clean test -Pintegration-test` -DtargetOS=<macos_x86_64 | windows_x86_64 | macos_arm_64 | linux_x86_64>
+`$ mvn clean test -Pintegration-test -DtargetOS=<macos_x86_64 | windows_x86_64 | macos_arm_64 | linux_x86_64>`
 
 Note: New tests will be added to this list by default. Please edit pom.xml to exclude work's in progress.  Look for the exclude list in the integration-test profile or the below text:
 
