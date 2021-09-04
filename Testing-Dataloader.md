@@ -95,6 +95,22 @@ Use an API enabled org. This includes developer orgs with the limitations listed
 
 `java -cp [jar] com.salesforce.dataloader.security.EncryptionUtil -e [PASSWORD]`
 
+
+## Run the integration tests without modifying pom.xml through bash script on mac and linux
+```
+$ cd <root of data loader clone directory>
+$ ./runtests.sh [-v <version number such as 52.0.0>] [-d] [-t <test class name>] <targetOS> <test org URL> <system admin username> <standard user username> <encrypted password>
+```
+**NOTE**: `targetOS` has to be one of `macos_x86_64, windows_x86_64, macos_arm_64, linux_x86_64`
+
+**NOTE**: skip the prefix "com.salesforce.dataloader" when specifying `test class name` in the optional parameter -t. For example, specify `-t dyna.DateConverterTest` if you want to only do a test run of DateConverterTest.
+
+**NOTE**: Specify `-v <version>` for example `-v 52.0.0`, if you want to test with an older version of WSC.
+
+**NOTE**: Specify `-d` to attach a remote debugger to the test run. The JVM running the tests is listening on port 5005.
+
+
+## Run the integration tests by modifying maven - all platforms
 ### Modify POM.XML
 Pass the below arguments to maven or modify the pom.xml (just don't check the modified pom.xml in!)
 
@@ -106,8 +122,6 @@ Pass the below arguments to maven or modify the pom.xml (just don't check the mo
 
 `<test.password>ENCRYPTED PASSWORD</test.password>`
 
-
-## Run the integration tests
 These tests encompass the core unit tests and all integration tests
 
 `$ mvn clean test -Pintegration-test -DtargetOS=<macos_x86_64 | windows_x86_64 | macos_arm_64 | linux_x86_64>`
