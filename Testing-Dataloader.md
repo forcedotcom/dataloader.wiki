@@ -96,7 +96,7 @@ Use an API enabled org. This includes developer orgs with the limitations listed
 `java -cp [jar] com.salesforce.dataloader.security.EncryptionUtil -e [PASSWORD]`
 
 
-## Run the integration tests without modifying pom.xml through bash script on mac and linux
+## Run the integration tests without modifying pom.xml through bash script - mac and linux
 ```
 $ cd <root of data loader clone directory>
 $ ./runtests.sh [-v <version number such as 52.0.0>] [-d] [-t <test class name>] <targetOS> <test org URL> <system admin username> <standard user username> <encrypted password>
