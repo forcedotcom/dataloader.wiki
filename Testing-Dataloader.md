@@ -103,7 +103,7 @@ $ ./runtests.sh [-v <version number such as 52.0.0>] [-d] [-t <test class name>]
 ```
 **NOTE**: `targetOS` has to be one of `macos_x86_64, windows_x86_64, macos_arm_64, linux_x86_64`
 
-**NOTE**: skip the prefix "com.salesforce.dataloader" when specifying `test class name` in the optional parameter -t. For example, specify `-t dyna.DateConverterTest` if you want to only do a test run of DateConverterTest.
+**NOTE**: skip the prefix "com.salesforce.dataloader" when specifying `test class name` in the optional parameter `-t`. For example, specify `-t dyna.DateConverterTest` if you want to only do a test run of DateConverterTest.
 
 **NOTE**: Specify `-v <version>` for example `-v 52.0.0`, if you want to test with an older version of WSC.
 
