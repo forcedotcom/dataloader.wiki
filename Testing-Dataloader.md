@@ -2,7 +2,7 @@ You've made edits and want to test them out to see how they work.
 ## 1. Run the core unit tests
 These tests do not require connectivity and are reasonably performant.
 
-`$ mvn clean test`
+`$ mvn clean test -DtargetOS=<macos_x86_64 | macos_arm_64 | windows_x86_64 | linux_x86_64>`
 
 Note: New tests will be added to this list by default. Please edit pom.xml to exclude the test if it requires connectivity. Look for the below text in the pom.xml and add an exclude pattern if appropriate.
 
