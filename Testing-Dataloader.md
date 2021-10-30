@@ -33,12 +33,16 @@ Use an API enabled org. This includes developer orgs with the limitations listed
 14. Set Data Type to "Date/Time" -> Next
 15. Set Field Label to "CustomDateTime" -> Next
 16. Next
-17. Save & New (Create Account.Integration_Status field)
-18. Set Data Type to "Text" -> Next
-19. Set Field Label to "Integration_Status"
-20. Set Length to "20" -> Next
-21. Next
-22. Save
+17. Save & New (Create Account.CustomDateOnly Field)
+18. Set Data Type to "Date" -> Next
+19. Set Field Label to "CustomDateOnly" -> Next
+20. Next
+21. Save & New (Create Account.Integration_Status field)
+22. Set Data Type to "Text" -> Next
+23. Set Field Label to "Integration_Status"
+24. Set Length to "20" -> Next
+25. Next
+26. Save
 
 ### Create a TestField custom entity
 1. Navigate to Create -> Objects
