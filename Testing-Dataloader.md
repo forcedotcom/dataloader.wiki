@@ -42,7 +42,11 @@ Use an API enabled org. This includes developer orgs with the limitations listed
 23. Set Field Label to "Integration_Status"
 24. Set Length to "20" -> Next
 25. Next
-26. Save
+26. Save & New (Create Account.RichText field)
+27. Set Data Type to "Text Area (Rich)" -> Next
+28. Set Field Label to "RichText"
+29. Next
+30. Save
 
 ### Create a TestField custom entity
 1. Navigate to Create -> Objects
