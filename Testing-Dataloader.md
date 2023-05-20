@@ -133,7 +133,7 @@ These tests encompass the core unit tests and all integration tests
 
 **Note**: New tests will be added to this list by default. Please edit pom.xml to exclude work's in progress.  Look for the exclude list in the integration-test profile or the below text:
 
-`<!-- INTEGRATION UNIT TESTS: revise to remove works in progress -->`
+`<!-- Specify the list of integration tests to exclude -->`
 
 ## Subsequent runs
 The tests clean up before and after runs but if the database is suspect, perform a mass delete on Accounts and Contacts, and TestField
