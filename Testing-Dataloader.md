@@ -2,7 +2,7 @@ You've made edits and want to test them out to see how they work.
 ## 1. Run the core unit tests
 These tests do not require connectivity and are reasonably performant.
 
-`$ mvn clean test -DtargetOS=<macos_x86_64 | macos_arm_64 | windows_x86_64 | linux_x86_64>`
+`$ mvn clean test`
 
 Note: New tests will be added to this list by default. Please edit pom.xml to exclude the test if it requires connectivity. Look for the below text in the pom.xml and add an exclude pattern if appropriate.
 
@@ -107,13 +107,10 @@ Use an API enabled org. This includes developer orgs with the limitations listed
 ## Run the integration tests without modifying pom.xml through bash script - mac and linux
 ```
 $ cd <root of data loader clone directory>
-$ ./runtests.sh [-v <version number such as 52.0.0>] [-d] [-t <test class name>] <targetOS> <test org URL> <system admin username> <standard user username> <encrypted password>
+$ ./runtests.sh [-d] [-t <test class name>] <test org URL> <system admin username> <standard user username> <encrypted password>
 ```
-**NOTE**: `targetOS` has to be one of `macos_x86_64, windows_x86_64, macos_arm_64, linux_x86_64`
 
 **NOTE**: skip the prefix "com.salesforce.dataloader" when specifying `test class name` in the optional parameter `-t`. For example, specify `-t dyna.DateConverterTest` if you want to only do a test run of DateConverterTest.
-
-**NOTE**: Specify `-v <version>` for example `-v 52.0.0`, if you want to test with an older version of WSC.
 
 **NOTE**: Specify `-d` to attach a remote debugger to the test run. The JVM running the tests is listening on port 5005.
 
@@ -132,9 +129,7 @@ Pass the below arguments to maven or modify the pom.xml (just don't check the mo
 
 These tests encompass the core unit tests and all integration tests
 
-`$ mvn clean test -Pintegration-test -DtargetOS=<macos_x86_64 | windows_x86_64 | macos_arm_64 | linux_x86_64>`
-
-**Note**: `-DtargetOS` specifies the OS platform on which code is compiled and tests are run.
+`$ mvn clean test -Pintegration-test`
 
 **Note**: New tests will be added to this list by default. Please edit pom.xml to exclude work's in progress.  Look for the exclude list in the integration-test profile or the below text:
 
