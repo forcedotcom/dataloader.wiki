@@ -118,9 +118,11 @@ $ ./runtests.sh [-d] [-t <test class name>] <test org URL> <system admin usernam
 ## Run the integration tests by invoking maven command - all platforms
 `$ mvn -Dtest.endpoint=<server URL> -Dtest.user.default=<admin login name> -Dtest.user.restricted=<non-admin login name> -Dtest.password=<encrypted password> clean verify`
 
-**Developer Note**: New tests will be added to the unit and integration test suites by default. Please edit pom.xml to exclude work's in progress.  Look for the following text and add the specific integration tests to exclude there:
-
-`<!-- Specify the list of integration tests to exclude -->`
-
 ## Subsequent runs
 The tests clean up before and after runs but if the database is suspect, perform a mass delete on Accounts and Contacts, and TestField
+
+## Developing new tests
+New tests will be added to the unit and integration test suites by default. If a test is an integration test (requires a server connection), exclude it from unit tests list by adding it to excluded tests in the unit tests section of pom.xml by looking for the line "<!-- skip integration tests -->".
+ 
+To exclude an integration test from integration tests suite, look for the following text in pom.xml and add the test to exclude:
+`<!-- Specify the list of integration tests to exclude -->`
