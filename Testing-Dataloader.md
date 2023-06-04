@@ -115,9 +115,8 @@ $ ./runtests.sh [-d] [-t <test class name>] <test org URL> <system admin usernam
 **NOTE**: Specify `-d` to attach a remote debugger to the test run. The JVM running the tests is listening on port 5005.
 
 
-## Run the integration tests by modifying maven - all platforms
-### Modify POM.XML
-Pass the below arguments to maven or modify the pom.xml (just don't check the modified pom.xml in!)
+## Run the integration tests by invoking maven command - all platforms
+Pass the below arguments to maven:
 
 `<test.endpoint>SERVER URL</test.endpoint>`
 
@@ -127,9 +126,7 @@ Pass the below arguments to maven or modify the pom.xml (just don't check the mo
 
 `<test.password>ENCRYPTED PASSWORD</test.password>`
 
-These tests encompass the core unit tests and all integration tests
-
-`$ mvn clean verify`
+`$ mvn -Dtest.endpoint=<server URL> -Dtest.user.default=<admin login name> -Dtest.user.restricted=<non-admin login name> -Dtest.password=<encrypted password> clean verify`
 
 **Note**: New tests will be added to this list by default. Please edit pom.xml to exclude work's in progress.  Look for the exclude list in the integration-test profile or the below text:
 
