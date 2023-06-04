@@ -116,7 +116,9 @@ $ ./runtests.sh [-d] [-t <test class name>] <test org URL> <system admin usernam
 
 
 ## Run the integration tests by invoking maven command - all platforms
-`$ mvn -Dtest.endpoint=<server URL> -Dtest.user.default=<admin login name> -Dtest.user.restricted=<non-admin login name> -Dtest.password=<encrypted password> clean verify`
+```
+$ mvn -Dtest.endpoint=<server URL> -Dtest.user.default=<admin login name> -Dtest.user.restricted=<non-admin login name> -Dtest.password=<encrypted password> clean verify
+```
 
 ## Subsequent runs
 The tests clean up before and after runs but if the database is suspect, perform a mass delete on Accounts and Contacts, and TestField
