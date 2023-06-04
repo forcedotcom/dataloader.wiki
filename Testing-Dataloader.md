@@ -116,19 +116,9 @@ $ ./runtests.sh [-d] [-t <test class name>] <test org URL> <system admin usernam
 
 
 ## Run the integration tests by invoking maven command - all platforms
-Pass the below arguments to maven:
-
-`<test.endpoint>SERVER URL</test.endpoint>`
-
-`<test.user.default>ADMIN LOGIN NAME</test.user.default>`
-
-`<test.user.restricted>NONADMIN LOGIN NAME</test.user.restricted>`
-
-`<test.password>ENCRYPTED PASSWORD</test.password>`
-
 `$ mvn -Dtest.endpoint=<server URL> -Dtest.user.default=<admin login name> -Dtest.user.restricted=<non-admin login name> -Dtest.password=<encrypted password> clean verify`
 
-**Note**: New tests will be added to this list by default. Please edit pom.xml to exclude work's in progress.  Look for the exclude list in the integration-test profile or the below text:
+**Developer Note**: New tests will be added to the unit and integration test suites by default. Please edit pom.xml to exclude work's in progress.  Look for the following text and add the specific integration tests to exclude there:
 
 `<!-- Specify the list of integration tests to exclude -->`
 
